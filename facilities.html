@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facilities &amp; Infrastructure | HGM Nursing Home</title>
+  <meta name="description"
+    content="Explore the modern medical facilities, ICU, operation theatres, specialist ultrasound & laser centres, cabins, and wards at HGM Nursing Home with interactive 3D circular photo galleries." />
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%236B4A35'/%3E%3Crect x='42' y='22' width='16' height='56' fill='%23C4272B'/%3E%3Crect x='22' y='42' width='56' height='16' fill='%23C4272B'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="facilities.css" />
+</head>
+
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav" style="background: rgba(20, 24, 28, 0.95); backdrop-filter: blur(10px);">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__brand">
+        <svg class="nav__cross" viewBox="0 0 100 100" aria-hidden="true">
+          <rect x="42" y="18" width="16" height="64" fill="currentColor" />
+          <rect x="18" y="42" width="64" height="16" fill="currentColor" />
+        </svg>
+        <span class="nav__brand-text">HGM<em>Nursing Home</em></span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="facilities.html" class="active" style="color: var(--cross);">Facilities</a>
+        <a href="index.html#specialist">Specialist</a>
+        <a href="index.html#visit">Visit</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="tel:+919876543210" class="nav__call">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.2c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+          </svg>
+          <span>Call Now</span>
+        </a>
+        <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false"
+          aria-controls="mobile-panel">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="nav__mobile" id="mobile-panel">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="facilities.html">Facilities</a>
+      <a href="index.html#specialist">Specialist</a>
+      <a href="index.html#visit">Visit</a>
+      <a href="tel:+919876543210" class="nav__mobile-call">Call Now — +91 98765 43210</a>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="fac-hero">
+    <div class="fac-hero__bg"></div>
+    <div class="fac-hero__content">
+      <p class="eyebrow eyebrow--light">
+        <svg class="eyebrow__cross" viewBox="0 0 100 100" aria-hidden="true">
+          <rect x="40" y="15" width="20" height="70" fill="currentColor" />
+          <rect x="15" y="40" width="70" height="20" fill="currentColor" />
+        </svg>
+        HGM Infrastructure &amp; Medical Facilities
+      </p>
+      <h1 class="fac-hero__title">State-of-the-Art Care,<br>Visualized in 3D</h1>
+      <p class="fac-hero__lede">Explore our dedicated medical departments, advanced surgical operating suites, intensive care units, and comfortable inpatient cabins in continuous 3D circular slideshows.</p>
+
+      <div class="fac-hero__stats">
+        <div class="fac-stat">
+          <span class="fac-stat__num">11+</span>
+          <span class="fac-stat__label">Departments &amp; Units</span>
+        </div>
+        <div class="fac-stat">
+          <span class="fac-stat__num">50+</span>
+          <span class="fac-stat__label">Real Facility Photos</span>
+        </div>
+        <div class="fac-stat">
+          <span class="fac-stat__num">24/7</span>
+          <span class="fac-stat__label">Emergency Care</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MASTER 3D CIRCULAR SHOWCASE ============ -->
+  <section class="showcase-3d">
+    <div class="showcase-3d__head">
+      <p class="eyebrow">
+        <svg class="eyebrow__cross" viewBox="0 0 100 100" aria-hidden="true">
+          <rect x="40" y="15" width="20" height="70" fill="currentColor" />
+          <rect x="15" y="40" width="70" height="20" fill="currentColor" />
+        </svg>
+        Interactive 3D Carousel
+      </p>
+      <h2>Explore Facilities in 3D Orbit</h2>
+      <p style="color: var(--ink-60); font-size: 1.05rem; margin-top: 0.5rem;">Drag, click, or use controls below to rotate photos along the circular 3D path</p>
+    </div>
+
+    <!-- Orbit visual guide -->
+    <div class="orbit-path-graphic"></div>
+
+    <!-- Master Stage -->
+    <div class="carousel-3d-stage" id="master-3d-stage">
+      <div class="carousel-3d-ring" id="master-3d-ring"></div>
+    </div>
+
+    <!-- Master Controls -->
+    <div class="carousel-3d-controls">
+      <button type="button" class="carousel-btn" id="master-prev" aria-label="Rotate Previous">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+
+      <button type="button" class="carousel-toggle-play" id="master-play">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <rect x="6" y="4" width="4" height="16"></rect>
+          <rect x="14" y="4" width="4" height="16"></rect>
+        </svg>
+        <span>Pause Rotation</span>
+      </button>
+
+      <button type="button" class="carousel-btn" id="master-next" aria-label="Rotate Next">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- ============ CATEGORY FILTER BAR ============ -->
+  <div class="filter-bar-wrap">
+    <div class="filter-bar" id="filter-bar">
+      <!-- Chips generated via JS -->
+    </div>
+  </div>
+
+  <!-- ============ DEPARTMENT SECTIONS ============ -->
+  <div id="dept-sections-container">
+    <!-- Populated dynamically via JS for all 11 image folders -->
+  </div>
+
+  <!-- ============ LIGHTBOX MODAL ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image Lightbox">
+    <div class="lightbox__dialog">
+      <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Close Lightbox">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="lightbox__body">
+        <button type="button" class="lightbox__nav-btn lightbox__nav-btn--prev" id="lightbox-prev" aria-label="Previous image">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+
+        <img src="" alt="" id="lightbox-img" class="lightbox__img" />
+
+        <button type="button" class="lightbox__nav-btn lightbox__nav-btn--next" id="lightbox-next" aria-label="Next image">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+      </div>
+
+      <div class="lightbox__footer">
+        <div class="lightbox__meta">
+          <h4 id="lightbox-title">Facility Image</h4>
+          <p id="lightbox-meta">HGM Nursing Home</p>
+        </div>
+        <a href="index.html#visit" class="btn btn--primary" style="padding: 0.6rem 1.3rem; font-size: 0.88rem;">Book Appointment</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="section__inner footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="nav__brand">
+          <svg class="nav__cross" viewBox="0 0 100 100" aria-hidden="true">
+            <rect x="42" y="18" width="16" height="64" fill="currentColor" />
+            <rect x="18" y="42" width="64" height="16" fill="currentColor" />
+          </svg>
+          <span class="nav__brand-text">HGM<em>Nursing Home</em></span>
+        </a>
+        <p>Multi-specialty care, all under one roof.</p>
+      </div>
+
+      <div class="footer__links">
+        <h4>Explore</h4>
+        <a href="index.html#about">About</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="index.html#specialist">Specialist</a>
+        <a href="index.html#visit">Visit</a>
+      </div>
+
+      <div class="footer__contact">
+        <h4>Contact</h4>
+        <a href="tel:+919876543210">+91 98765 43210</a>
+        <span>Assam, India</span>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span id="year"></span> HGM Nursing Home. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919876543210" class="fab" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path fill="currentColor"
+        d="M16 3C9 3 3 8.6 3 15.5c0 3 1.1 5.7 3 7.8L4.6 29l6-1.8c1.6.8 3.4 1.3 5.4 1.3 7 0 13-5.6 13-12.5S23 3 16 3z" />
+    </svg>
+  </a>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 4l-8 8h5v8h6v-8h5z" fill="currentColor" />
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+  <script src="facilities.js"></script>
+</body>
+
+</html>
