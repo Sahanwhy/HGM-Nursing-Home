@@ -1,0 +1,538 @@
+/* ==========================================================================
+   HGM NURSING HOME — Specialists & Consultants Page Styles
+   ========================================================================== */
+
+/* Hero Section */
+.spec-hero {
+  position: relative;
+  background: linear-gradient(135deg, var(--ink) 0%, #1a2228 100%);
+  color: var(--paper);
+  padding: 10rem 1.5rem 5rem;
+  overflow: hidden;
+}
+
+.spec-hero__bg {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: radial-gradient(circle at 80% 20%, rgba(196, 39, 43, 0.18) 0%, transparent 60%),
+              radial-gradient(circle at 15% 85%, rgba(72, 101, 122, 0.22) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.spec-hero__content {
+  position: relative;
+  max-width: var(--container);
+  margin: 0 auto;
+  z-index: 2;
+}
+
+.spec-hero__title {
+  font-size: clamp(2.4rem, 5.2vw, 4rem);
+  color: var(--paper);
+  margin: 0.8rem 0 1.2rem;
+  line-height: 1.08;
+}
+
+.spec-hero__lede {
+  font-size: 1.18rem;
+  max-width: 720px;
+  color: rgba(251, 250, 246, 0.88);
+  font-weight: 400;
+  margin-bottom: 2.2rem;
+  line-height: 1.6;
+}
+
+.spec-hero__stats {
+  display: flex;
+  gap: 3rem;
+  margin-top: 2.5rem;
+  flex-wrap: wrap;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 2rem;
+}
+
+.spec-stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.spec-stat__num {
+  font-family: var(--font-utility);
+  font-size: 2.6rem;
+  color: var(--cross);
+  line-height: 1;
+}
+
+.spec-stat__label {
+  font-size: 0.88rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: rgba(251, 250, 246, 0.7);
+  margin-top: 0.35rem;
+}
+
+/* Interactive Toolbar (Sticky Search & Filter) */
+.spec-toolbar-wrap {
+  position: sticky;
+  top: 76px;
+  z-index: 90;
+  background: rgba(237, 244, 247, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--ink-15);
+  padding: 1rem 0;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+}
+
+.spec-toolbar {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (min-width: 900px) {
+  .spec-toolbar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+/* Live Search Box */
+.spec-search-box {
+  position: relative;
+  min-width: 280px;
+  max-width: 400px;
+  flex-shrink: 0;
+}
+
+.spec-search-box svg {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  color: var(--slate);
+  pointer-events: none;
+}
+
+.spec-search-input {
+  width: 100%;
+  padding: 0.65rem 1rem 0.65rem 2.6rem;
+  border-radius: 50px;
+  border: 1.5px solid var(--ink-15);
+  background: var(--paper);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--ink);
+  transition: all 0.25s ease;
+}
+
+.spec-search-input:focus {
+  outline: none;
+  border-color: var(--cross);
+  box-shadow: 0 0 0 3px rgba(196, 39, 43, 0.15);
+}
+
+/* Department Filter Pills */
+.spec-pills {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--slate) transparent;
+}
+
+.spec-pills::-webkit-scrollbar {
+  height: 4px;
+}
+
+.spec-pill {
+  padding: 0.5rem 1.1rem;
+  border-radius: 50px;
+  font-family: var(--font-utility);
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+  background: var(--paper);
+  color: var(--ink-60);
+  border: 1px solid var(--ink-15);
+  white-space: nowrap;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.spec-pill:hover {
+  background: #eae5db;
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.spec-pill.active {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+  box-shadow: 0 2px 8px rgba(20, 24, 28, 0.15);
+}
+
+/* Main Content Area */
+.spec-content {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 4rem 1.5rem 6rem;
+}
+
+/* Department Section Group */
+.spec-dept-group {
+  margin-bottom: 4.5rem;
+  scroll-margin-top: 160px;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.spec-dept-group.hidden {
+  display: none !important;
+}
+
+.spec-dept-header {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--ink-15);
+}
+
+.spec-dept-num {
+  font-family: var(--font-utility);
+  font-size: 1.8rem;
+  color: var(--cross);
+  background: rgba(196, 39, 43, 0.08);
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.spec-dept-title-wrap h2 {
+  font-size: 1.8rem;
+  color: var(--ink);
+}
+
+.spec-dept-subtitle {
+  font-size: 0.92rem;
+  color: var(--slate);
+  margin-top: 0.15rem;
+  font-weight: 500;
+}
+
+/* Doctors Card Grid */
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.8rem;
+}
+
+/* Doctor Card */
+.doc-card {
+  background: var(--paper);
+  border-radius: var(--radius);
+  border: 1px solid var(--ink-15);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 6px 20px rgba(20, 24, 28, 0.03);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.doc-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--walnut) 0%, var(--cross) 100%);
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+.doc-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px rgba(20, 24, 28, 0.1);
+  border-color: rgba(196, 39, 43, 0.3);
+}
+
+.doc-card:hover::before {
+  opacity: 1;
+}
+
+.doc-card.hidden {
+  display: none !important;
+}
+
+/* Card Header & Avatar */
+.doc-card__header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2rem;
+  margin-bottom: 1.2rem;
+}
+
+.doc-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--walnut) 0%, var(--ink) 100%);
+  color: var(--paper);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(107, 74, 53, 0.25);
+  border: 2px solid var(--paper);
+}
+
+.doc-avatar--female {
+  background: linear-gradient(135deg, #7c3aed 0%, var(--ink) 100%);
+}
+
+.doc-avatar--urology {
+  background: linear-gradient(135deg, var(--cross) 0%, var(--walnut-deep) 100%);
+}
+
+.doc-meta {
+  flex-grow: 1;
+}
+
+.doc-meta__dept-tag {
+  display: inline-block;
+  font-family: var(--font-utility);
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--walnut);
+  background: rgba(107, 74, 53, 0.08);
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  margin-bottom: 0.4rem;
+}
+
+.doc-card__name {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.doc-card__degree {
+  font-family: var(--font-utility);
+  font-size: 1.05rem;
+  letter-spacing: 0.05em;
+  color: var(--cross);
+  font-weight: 700;
+  margin-top: 0.25rem;
+}
+
+/* Card Body & Info */
+.doc-card__body {
+  margin-bottom: 1.5rem;
+  flex-grow: 1;
+}
+
+.doc-card__desc {
+  font-size: 0.95rem;
+  color: var(--ink-60);
+  line-height: 1.55;
+  margin-bottom: 1rem;
+}
+
+.doc-card__highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.doc-tag {
+  font-size: 0.82rem;
+  background: var(--sky);
+  color: var(--slate);
+  padding: 0.25rem 0.65rem;
+  border-radius: 30px;
+  border: 1px solid rgba(72, 101, 122, 0.15);
+  font-weight: 500;
+}
+
+/* Card Actions */
+.doc-card__actions {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  padding-top: 1.2rem;
+  border-top: 1px dashed var(--ink-15);
+}
+
+.btn--consult {
+  flex-grow: 1;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.2rem;
+  font-size: 0.92rem;
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 8px;
+  transition: all 0.25s ease;
+}
+
+.btn--consult:hover {
+  background: var(--cross);
+  color: var(--paper);
+  box-shadow: 0 4px 14px rgba(196, 39, 43, 0.3);
+}
+
+.btn--consult svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* Doctor Overview Table Section */
+.spec-summary-sec {
+  background: var(--paper);
+  border-radius: var(--radius);
+  padding: 3rem 2rem;
+  border: 1px solid var(--ink-15);
+  margin-top: 4rem;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.04);
+}
+
+.spec-summary-head {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.spec-summary-head h2 {
+  font-size: 2.2rem;
+  color: var(--ink);
+}
+
+.spec-summary-head p {
+  color: var(--slate);
+  font-size: 1.05rem;
+  margin-top: 0.4rem;
+}
+
+.spec-table-wrap {
+  overflow-x: auto;
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.spec-table th {
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-utility);
+  letter-spacing: 0.08em;
+  font-size: 1.05rem;
+  padding: 1rem 1.2rem;
+  text-transform: uppercase;
+}
+
+.spec-table th:first-child {
+  border-top-left-radius: 8px;
+}
+.spec-table th:last-child {
+  border-top-right-radius: 8px;
+}
+
+.spec-table td {
+  padding: 1.1rem 1.2rem;
+  border-bottom: 1px solid var(--ink-15);
+  font-size: 0.98rem;
+  color: var(--ink);
+  vertical-align: middle;
+}
+
+.spec-table tr:hover td {
+  background: rgba(237, 244, 247, 0.6);
+}
+
+.spec-table .dept-cell {
+  font-weight: 700;
+  font-family: var(--font-display);
+  color: var(--walnut-deep);
+  font-size: 1.1rem;
+}
+
+.spec-table .doc-badge-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.spec-table .doc-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.spec-table .doc-degree-pill {
+  font-family: var(--font-utility);
+  background: rgba(196, 39, 43, 0.1);
+  color: var(--cross-deep);
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+/* No results state */
+.spec-no-results {
+  text-align: center;
+  padding: 4rem 1rem;
+  background: var(--paper);
+  border-radius: var(--radius);
+  border: 1px dashed var(--ink-15);
+}
+
+.spec-no-results h3 {
+  font-size: 1.5rem;
+  color: var(--ink);
+  margin-bottom: 0.5rem;
+}
+
+.spec-no-results p {
+  color: var(--slate);
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+  .spec-hero {
+    padding: 8rem 1.2rem 4rem;
+  }
+  .spec-dept-header {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  .doc-card {
+    padding: 1.5rem;
+  }
+  .spec-summary-sec {
+    padding: 2rem 1rem;
+  }
+}

@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Specialists &amp; Doctors | HGM Nursing Home</title>
+  <meta name="description"
+    content="Meet the expert medical specialists and consultant doctors across Obs & Gyn, Surgery, Medicine, Urology, Paediatrics, Radiology, and Pathology at HGM Nursing Home Golaghat." />
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%236B4A35'/%3E%3Crect x='42' y='22' width='16' height='56' fill='%23C4272B'/%3E%3Crect x='22' y='42' width='56' height='16' fill='%23C4272B'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="specialists.css" />
+</head>
+
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav" style="background: rgba(20, 24, 28, 0.95); backdrop-filter: blur(10px);">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__brand">
+        <svg class="nav__cross" viewBox="0 0 100 100" aria-hidden="true">
+          <rect x="42" y="18" width="16" height="64" fill="currentColor" />
+          <rect x="18" y="42" width="64" height="16" fill="currentColor" />
+        </svg>
+        <span class="nav__brand-text">HGM<em>Nursing Home</em></span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="specialists.html" class="active" style="color: var(--cross);">Specialist</a>
+        <a href="index.html#visit">Visit</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="tel:+919435515702" class="nav__call">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.2c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+          </svg>
+          <span>Call Now</span>
+        </a>
+        <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false"
+          aria-controls="mobile-panel">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="nav__mobile" id="mobile-panel">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="facilities.html">Facilities</a>
+      <a href="specialists.html" class="active" style="color: var(--cross);">Specialist</a>
+      <a href="index.html#visit">Visit</a>
+      <a href="tel:+919435515702" class="nav__mobile-call">Call Now — +91 94355 15702</a>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="spec-hero">
+    <div class="spec-hero__bg"></div>
+    <div class="spec-hero__content">
+      <p class="eyebrow eyebrow--light">
+        <svg class="eyebrow__cross" viewBox="0 0 100 100" aria-hidden="true">
+          <rect x="40" y="15" width="20" height="70" fill="currentColor" />
+          <rect x="15" y="40" width="70" height="20" fill="currentColor" />
+        </svg>
+        HGM Medical Faculty &amp; Consultants
+      </p>
+      <h1 class="spec-hero__title">Our Specialist Doctors &amp;<br>Clinical Consultants</h1>
+      <p class="spec-hero__lede">Experienced clinical consultants across 7 major medical departments, providing dedicated outpatient consultations, advanced diagnostic imaging, laser urology procedures, and inpatient care under one roof.</p>
+
+      <div class="spec-hero__stats">
+        <div class="spec-stat">
+          <span class="spec-stat__num">7</span>
+          <span class="spec-stat__label">Clinical Departments</span>
+        </div>
+        <div class="spec-stat">
+          <span class="spec-stat__num">9</span>
+          <span class="spec-stat__label">Expert Consultants</span>
+        </div>
+        <div class="spec-stat">
+          <span class="spec-stat__num">100%</span>
+          <span class="spec-stat__label">Dedicated Care</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INTERACTIVE TOOLBAR ============ -->
+  <div class="spec-toolbar-wrap">
+    <div class="spec-toolbar">
+      <!-- Search Input -->
+      <div class="spec-search-box">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="currentColor"/>
+        </svg>
+        <input type="text" id="doc-search" class="spec-search-input" placeholder="Search doctor name, degree, or specialty..." aria-label="Search doctors" />
+      </div>
+
+      <!-- Department Filter Pills -->
+      <div class="spec-pills" role="tablist" aria-label="Department filters">
+        <button class="spec-pill active" data-target="all" role="tab">All Departments</button>
+        <button class="spec-pill" data-target="obs-gyn" role="tab">Obs &amp; Gyn</button>
+        <button class="spec-pill" data-target="surgery" role="tab">Surgery</button>
+        <button class="spec-pill" data-target="medicine" role="tab">Medicine</button>
+        <button class="spec-pill" data-target="urology" role="tab">Urology</button>
+        <button class="spec-pill" data-target="paediatrics" role="tab">Paediatrics</button>
+        <button class="spec-pill" data-target="radiology" role="tab">Radiology</button>
+        <button class="spec-pill" data-target="pathology" role="tab">Pathology</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ MAIN CONTENT & DOCTORS LIST ============ -->
+  <main class="spec-content">
+
+    <!-- NO RESULTS MESSAGE (Hidden by default) -->
+    <div id="no-results" class="spec-no-results" style="display: none;">
+      <h3>No matching specialists found</h3>
+      <p>Try clearing your search term or selecting "All Departments".</p>
+    </div>
+
+    <!-- 1. OBS & GYN DEPARTMENT -->
+    <section class="spec-dept-group" data-dept="obs-gyn" id="dept-obs-gyn">
+      <div class="spec-dept-header">
+        <div class="spec-dept-num">01</div>
+        <div class="spec-dept-subtitle-wrap">
+          <h2>Obs &amp; Gyn</h2>
+          <p class="spec-dept-subtitle">Obstetrics &amp; Gynaecology • Women's Health &amp; Maternity Care</p>
+        </div>
+      </div>
+
+      <div class="doctors-grid">
+        <div class="doc-card" data-name="Dr. Beena Hazarika" data-dept-name="Obs & Gyn Obstetrics Gynaecology" data-degree="MD">
+          <div class="doc-card__header">
+            <div class="doc-avatar doc-avatar--female">BH</div>
+            <div class="doc-meta">
+              <span class="doc-meta__dept-tag">Obs &amp; Gyn</span>
+              <h3 class="doc-card__name">Dr. Beena Hazarika</h3>
+              <p class="doc-card__degree">MD</p>
+            </div>
+          </div>
+          <div class="doc-card__body">
+            <p class="doc-card__desc">Senior Consultant Obstetrician &amp; Gynaecologist specializing in maternal care, high-risk pregnancies, gynaecological evaluations, and women's wellness services.</p>
+            <div class="doc-card__highlights">
+              <span class="doc-tag">Obstetrics</span>
+              <span class="doc-tag">Gynaecology</span>
+              <span class="doc-tag">Maternal Care</span>
+            </div>
+          </div>
+          <div class="doc-card__actions">
+            <a href="https://wa.me/919435515702?text=Hello%20HGM%20Nursing%20Home,%20I%20would%20like%20to%20book%20a%20consultation%20with%20Dr.%20Beena%20Hazarika%20(Obs%20%26%20Gyn)." target="_blank" rel="noopener" class="btn btn--consult">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path fill="currentColor" d="M16 3C9 3 3 8.6 3 15.5c0 3 1.1 5.7 3 7.8L4.6 29l6-1.8c1.6.8 3.4 1.3 5.4 1.3 7 0 13-5.6 13-12.5S23 3 16 3z"/>
+              </svg>
+              <span>Book Consultation</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SURGERY DEPARTMENT -->
+    <section class="spec-dept-group" data-dept="surgery" id="dept-surgery">
+      <div class="spec-dept-header">
+        <div class="spec-dept-num">02</div>
+        <div class="spec-dept-subtitle-wrap">
+          <h2>Surgery</h2>
+          <p class="spec-dept-subtitle">General &amp; Operative Surgery • Modern Surgical Suites</p>
+        </div>
+      </div>
+
+      <div class="doctors-grid">
+        <div class="doc-card" data-name="Dr. Bhaskar Hazarika" data-dept-name="Surgery General Surgery Operative" data-degree="MS">
+          <div class="doc-card__header">
+            <div class="doc-avatar">BH</div>
+            <div class="doc-meta">
+              <span class="doc-meta__dept-tag">Surgery</span>
+              <h3 class="doc-card__name">Dr. Bhaskar Hazarika</h3>
+              <p class="doc-card__degree">MS</p>
+            </div>
+          </div>
+          <div class="doc-card__body">
+            <p class="doc-card__desc">Senior Consultant Surgeon providing general operative procedures, abdominal surgery, trauma management, and minor/major surgical interventions with utmost safety.</p>
+            <div class="doc-card__highlights">
+              <span class="doc-tag">General Surgery</span>
+              <span class="doc-tag">Operative Care</span>
+              <span class="doc-tag">Trauma Management</span>
+            </div>
+          </div>
+          <div class="doc-card__actions">
+            <a href="https://wa.me/919435515702?text=Hello%20HGM%20Nursing%20Home,%20I%20would%20like%20to%20book%20a%20consultation%20with%20Dr.%20Bhaskar%20Hazarika%20(Surgery)." target="_blank" rel="noopener" class="btn btn--consult">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path fill="currentColor" d="M16 3C9 3 3 8.6 3 15.5c0 3 1.1 5.7 3 7.8L4.6 29l6-1.8c1.6.8 3.4 1.3 5.4 1.3 7 0 13-5.6 13-12.5S23 3 16 3z"/>
+              </svg>
+              <span>Book Consultation</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MEDICINE DEPARTMENT -->
+    <section class="spec-dept-group" data-dept="medicine" id="dept-medicine">
+      <div class="spec-dept-header">
+        <div class="spec-dept-num">03</div>
+        <div class="spec-dept-subtitle-wrap">
+          <h2>Medicine</h2>
+          <p class="spec-dept-subtitle">General Medicine • Internal Health &amp; Outpatient OPD Services</p>
+        </div>
+      </div>
+
+      <div class="doctors-grid">
+        <!-- Dr. G.C. Khandelwal -->
+        <div class="doc-card" data-name="Dr. G.C. Khandelwal" data-dept-name="Medicine General Medicine OPD Internal" data-degree="MD">
+          <div class="doc-card__header">
+            <div class="doc-avatar">GK</div>
+            <div class="doc-meta">
+              <span class="doc-meta__dept-tag">Medicine</span>
+              <h3 class="doc-card__name">Dr. G.C. Khandelwal</h3>
+              <p class="doc-card__degree">MD</p>
+            </div>
+          </div>
+          <div class="doc-card__body">
+            <p class="doc-card__desc">Senior Consultant Physician specializing in general medicine, chronic disease management, lifestyle disorders, infection control, and routine OPD evaluations.</p>
+            <div class="doc-card__highlights">
+              <span class="doc-tag">General Medicine</span>
+              <span class="doc-tag">OPD Consultation</span>
+              <span class="doc-tag">Chronic Illness</span>
+            </div>
+          </div>
+          <div class="doc-card__actions">
+            <a href="https://wa.me/919435515702?text=Hello%20HGM%20Nursing%20Home,%20I%20would%20like%20to%20book%20a%20consultation%20with%20Dr.%20G.C.%20Khandelwal%20(Medicine)." target="_blank" rel="noopener" class="btn btn--consult">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path fill="currentColor" d="M16 3C9 3 3 8.6 3 15.5c0 3 1.1 5.7 3 7.8L4.6 29l6-1.8c1.6.8 3.4 1.3 5.4 1.3 7 0 13-5.6 13-12.5S23 3 16 3z"/>
+              </svg>
+              <span>Book Consultation</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Dr. Kakoli Talukdar -->
+        <div class="doc-card" data-name="Dr. Kakoli Talukdar" data-dept-name="Medicine General Medicine OPD Internal" data-degree="MD">
+          <div class="doc-card__header">
+            <div class="doc-avatar doc-avatar--female">KT</div>
+            <div class="doc-meta">
+              <span class="doc-meta__dept-tag">Medicine</span>
+              <h3 class="doc-card__name">Dr. Kakoli Talukdar</h3>
+              <p class="doc-card__degree">MD</p>
+            </div>
+          </div>
+          <div class="doc-card__body">
+            <p class="doc-card__desc">Consultant Physician providing expert diagnosis and comprehensive treatment for internal illnesses, hypertension, metabolic disorders, and general adult care.</p>
+            <div class="doc-card__highlights">
+              <span class="doc-tag">Internal Medicine</span>
+              <span class="doc-tag">Preventive Care</span>
+              <span class="doc-tag">Adult OPD</span>
+            </div>
+          </div>
+          <div class="doc-card__actions">
+            <a href="https://wa.me/919435515702?text=Hello%20HGM%20Nursing%20Home,%20I%20would%20like%20to%20book%20a%20consultation%20with%20Dr.%20Kakoli%20Talukdar%20(Medicine)." target="_blank" rel="noopener" class="btn btn--consult">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path fill="currentColor" d="M16 3C9 3 3 8.6 3 15.5c0 3 1.1 5.7 3 7.8L4.6 29l6-1.8c1.6.8 3.4 1.3 5.4 1.3 7 0 13-5.6 13-12.5S23 3 16 3z"/>
+              </svg>
+              <span>Book Consultation</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. UROLOGY DEPARTMENT -->
+    <section class="spec-dept-group" data-dept="urology" id="dept-urology">
+      <div class="spec-dept-header">
+        <div class="spec-dept-num">04</div>
+        <div class="spec-dept-subtitle-wrap">
+          <h2>Urology</h2>
+          <p class="spec-dept-subtitle">Urology &amp; MB Stone Laser Centre • Advanced Kidney Stone Care</p>
+        </div>
+      </div>
+
+      <div class="doctors-grid">
+        <div class="doc-card" data-name="Dr. Hrishikesh Bordoloi" data-dept-name="Urology MB Stone Laser Centre Kidney Stones" data-degree="MS Mch">
+          <div class="doc-card__header">
+            <div class="doc-avatar doc-avatar--urology">HB</div>
+            <div class="doc-meta">
+              <span class="doc-meta__dept-tag">Urology Specialist</span>
+              <h3 class="doc-card__name">Dr. Hrishikesh Bordoloi</h3>
+              <p class="doc-card__degree">MS, MCh</p>
+            </div>
+          </div>
+          <div class="doc-card__body">
+            <p class="doc-card__desc">Senior Consultant Urologist heading the MB Stone Laser Centre. Expert in minimally invasive laser lithotripsy, renal stone treatments, prostate disorders, and endourology.</p>
+            <div class="doc-card__highlights">
+              <span class="doc-tag">MB Stone Laser Centre</span>
+              <span class="doc-tag">Laser Lithotripsy</span>
+              <span class="doc-tag">Endourology</span>
+            </div>
+          </div>
+          <div class="doc-card__actions">
+            <a href="https://wa.me/919435515702?text=Hello%20HGM%20Nursing%20Home,%20I%20would%20like%20to%20book%20a%20consultation%20with%20Dr.%20Hrishikesh%20Bordoloi%20(Urology)." target="_blank" rel="noopener" class="btn btn--consult">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path fill="currentColor" d="M16 3C9 3 3 8.6 3 15.5c0 3 1.1 5.7 3 7.8L4.6 29l6-1.8c1.6.8 3.4 1.3 5.4 1.3 7 0 13-5.6 13-12.5S23 3 16 3z"/>
+              </svg>
+              <span>Book Consultation</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PAEDIATRICS DEPARTMENT -->
+    <section class="spec-dept-group" data-dept="paediatrics" id="dept-paediatrics">
+      <div class="spec-dept-header">
+        <div class="spec-dept-num">05</div>
+        <div class="spec-dept-subtitle-wrap">
+          <h2>Paediatrics</h2>
+          <p class="spec-dept-subtitle">Child Healthcare • Newborn &amp; Infant Wellness</p>
+        </div>
+      </div>
+
+      <div class="doctors-grid">
+        <div class="doc-card" data-name="Dr. Abhijit Konwar" data-dept-name="Paediatrics Child Healthcare Infant Medical" data-degree="DCH">
+          <div class="doc-card__header">
+            <div class="doc-avatar">AK</div>
+            <div class="doc-meta">
+              <span class="doc-meta__dept-tag">Paediatrics</span>
+              <h3 class="doc-card__name">Dr. Abhijit Konwar</h3>
+              <p class="doc-card__degree">DCH</p>
+            </div>
+          </div>
+          <div class="doc-card__body">
+            <p class="doc-card__desc">Consultant Paediatrician providing compassionate care for newborns, infants, children, and adolescents, including growth monitoring, childhood infections, and general paediatric illness.</p>
+            <div class="doc-card__highlights">
+              <span class="doc-tag">Child Health</span>
+              <span class="doc-tag">Infant Care</span>
+              <span class="doc-tag">Paediatric OPD</span>
+            </div>
+          </div>
+          <div class="doc-card__actions">
+            <a href="https://wa.me/919435515702?text=Hello%20HGM%20Nursing%20Home,%20I%20would%20like%20to%20book%20a%20consultation%20with%20Dr.%20Abhijit%20Konwar%20(Paediatrics)." target="_blank" rel="noopener" class="btn btn--consult">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path fill="currentColor" d="M16 3C9 3 3 8.6 3 15.5c0 3 1.1 5.7 3 7.8L4.6 29l6-1.8c1.6.8 3.4 1.3 5.4 1.3 7 0 13-5.6 13-12.5S23 3 16 3z"/>
+              </svg>
+              <span>Book Consultation</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. RADIOLOGY DEPARTMENT -->
+    <section class="spec-dept-group" data-dept="radiology" id="dept-radiology">
+      <div class="spec-dept-header">
+        <div class="spec-dept-num">06</div>
+        <div class="spec-dept-subtitle-wrap">
+          <h2>Radiology</h2>
+          <p class="spec-dept-subtitle">Dr. Bina Hazarika Ultrasound Centre &amp; Diagnostic Imaging</p>
+        </div>
+      </div>
+
+      <div class="doctors-grid">
+        <div class="doc-card" data-name="Dr. Ajit Baruah" data-dept-name="Radiology Ultrasound Dr Bina Hazarika Diagnostics Scan" data-degree="Radiology Consultant">
+          <div class="doc-card__header">
+            <div class="doc-avatar">AB</div>
+            <div class="doc-meta">
+              <span class="doc-meta__dept-tag">Radiology Specialist</span>
+              <h3 class="doc-card__name">Dr. Ajit Baruah</h3>
+              <p class="doc-card__degree">Radiologist</p>
+            </div>
+          </div>
+          <div class="doc-card__body">
+            <p class="doc-card__desc">Consultant Radiologist attached to the Dr. Bina Hazarika Ultrasound Centre. Expert in diagnostic sonography, high-resolution abdominal scans, Doppler studies, and diagnostic imaging.</p>
+            <div class="doc-card__highlights">
+              <span class="doc-tag">Ultrasound Centre</span>
+              <span class="doc-tag">Sonography</span>
+              <span class="doc-tag">Diagnostic Scans</span>
+            </div>
+          </div>
+          <div class="doc-card__actions">
+            <a href="https://wa.me/919435515702?text=Hello%20HGM%20Nursing%20Home,%20I%20would%20like%20to%20book%20an%20ultrasound%20/%20radiology%20scan%20with%20Dr.%20Ajit%20Baruah." target="_blank" rel="noopener" class="btn btn--consult">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path fill="currentColor" d="M16 3C9 3 3 8.6 3 15.5c0 3 1.1 5.7 3 7.8L4.6 29l6-1.8c1.6.8 3.4 1.3 5.4 1.3 7 0 13-5.6 13-12.5S23 3 16 3z"/>
+              </svg>
+              <span>Book Scan / Consultation</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. PATHOLOGY DEPARTMENT -->
+    <section class="spec-dept-group" data-dept="pathology" id="dept-pathology">
+      <div class="spec-dept-header">
+        <div class="spec-dept-num">07</div>
+        <div class="spec-dept-subtitle-wrap">
+          <h2>Pathology</h2>
+          <p class="spec-dept-subtitle">Diagnostic Pathology &amp; Clinical Laboratory Services</p>
+        </div>
+      </div>
+
+      <div class="doctors-grid">
+        <!-- Dr. Dipak Das -->
+        <div class="doc-card" data-name="Dr. Dipak Das" data-dept-name="Pathology Diagnostic Lab Laboratory Clinical" data-degree="Pathologist">
+          <div class="doc-card__header">
+            <div class="doc-avatar">DD</div>
+            <div class="doc-meta">
+              <span class="doc-meta__dept-tag">Pathology</span>
+              <h3 class="doc-card__name">Dr. Dipak Das</h3>
+              <p class="doc-card__degree">Pathologist</p>
+            </div>
+          </div>
+          <div class="doc-card__body">
+            <p class="doc-card__desc">Consultant Pathologist overseeing diagnostic laboratory investigations, haematology, biochemistry, and clinical pathology for accurate and rapid diagnostic reporting.</p>
+            <div class="doc-card__highlights">
+              <span class="doc-tag">Clinical Pathology</span>
+              <span class="doc-tag">Lab Diagnostics</span>
+              <span class="doc-tag">Haematology</span>
+            </div>
+          </div>
+          <div class="doc-card__actions">
+            <a href="https://wa.me/919435515702?text=Hello%20HGM%20Nursing%20Home,%20I%20would%20like%20to%20enquire%20about%20Pathology%20Lab%20tests%20with%20Dr.%20Dipak%20Das." target="_blank" rel="noopener" class="btn btn--consult">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path fill="currentColor" d="M16 3C9 3 3 8.6 3 15.5c0 3 1.1 5.7 3 7.8L4.6 29l6-1.8c1.6.8 3.4 1.3 5.4 1.3 7 0 13-5.6 13-12.5S23 3 16 3z"/>
+              </svg>
+              <span>Enquire Lab Test</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Dr. Siddhartha Deuri -->
+        <div class="doc-card" data-name="Dr. Siddhartha Deuri" data-dept-name="Pathology Diagnostic Lab Laboratory Clinical" data-degree="Pathologist">
+          <div class="doc-card__header">
+            <div class="doc-avatar">SD</div>
+            <div class="doc-meta">
+              <span class="doc-meta__dept-tag">Pathology</span>
+              <h3 class="doc-card__name">Dr. Siddhartha Deuri</h3>
+              <p class="doc-card__degree">Pathologist</p>
+            </div>
+          </div>
+          <div class="doc-card__body">
+            <p class="doc-card__desc">Consultant Pathologist focused on advanced laboratory diagnostic testing, histopathology, routine screening, and diagnostic evaluation.</p>
+            <div class="doc-card__highlights">
+              <span class="doc-tag">Diagnostic Lab</span>
+              <span class="doc-tag">Histopathology</span>
+              <span class="doc-tag">Biochemistry</span>
+            </div>
+          </div>
+          <div class="doc-card__actions">
+            <a href="https://wa.me/919435515702?text=Hello%20HGM%20Nursing%20Home,%20I%20would%20like%20to%20enquire%20about%20Pathology%20Lab%20tests%20with%20Dr.%20Siddhartha%20Deuri." target="_blank" rel="noopener" class="btn btn--consult">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path fill="currentColor" d="M16 3C9 3 3 8.6 3 15.5c0 3 1.1 5.7 3 7.8L4.6 29l6-1.8c1.6.8 3.4 1.3 5.4 1.3 7 0 13-5.6 13-12.5S23 3 16 3z"/>
+              </svg>
+              <span>Enquire Lab Test</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SUMMARY OVERVIEW TABLE ============ -->
+    <section class="spec-summary-sec">
+      <div class="spec-summary-head">
+        <p class="eyebrow" style="justify-content: center;">
+          <svg class="eyebrow__cross" viewBox="0 0 100 100" aria-hidden="true">
+            <rect x="40" y="15" width="20" height="70" fill="currentColor" />
+            <rect x="15" y="40" width="70" height="20" fill="currentColor" />
+          </svg>
+          Quick Department Summary
+        </p>
+        <h2>Clinical Departments &amp; Consultants Directory</h2>
+        <p>Complete directory list of consultants available at HGM Nursing Home</p>
+      </div>
+
+      <div class="spec-table-wrap">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th style="width: 80px;">No.</th>
+              <th>Clinical Department</th>
+              <th>Consultant(s)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="font-weight: 700; color: var(--cross);">1</td>
+              <td class="dept-cell">Obs &amp; Gyn</td>
+              <td>
+                <div class="doc-badge-list">
+                  <div class="doc-item">
+                    <strong>Dr. Beena Hazarika</strong>
+                    <span class="doc-degree-pill">MD</span>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td style="font-weight: 700; color: var(--cross);">2</td>
+              <td class="dept-cell">Surgery</td>
+              <td>
+                <div class="doc-badge-list">
+                  <div class="doc-item">
+                    <strong>Dr. Bhaskar Hazarika</strong>
+                    <span class="doc-degree-pill">MS</span>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td style="font-weight: 700; color: var(--cross);">3</td>
+              <td class="dept-cell">Medicine</td>
+              <td>
+                <div class="doc-badge-list">
+                  <div class="doc-item">
+                    <strong>Dr. G.C. Khandelwal</strong>
+                    <span class="doc-degree-pill">MD</span>
+                  </div>
+                  <div class="doc-item">
+                    <strong>Dr. Kakoli Talukdar</strong>
+                    <span class="doc-degree-pill">MD</span>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td style="font-weight: 700; color: var(--cross);">4</td>
+              <td class="dept-cell">Urology</td>
+              <td>
+                <div class="doc-badge-list">
+                  <div class="doc-item">
+                    <strong>Dr. Hrishikesh Bordoloi</strong>
+                    <span class="doc-degree-pill">MS, MCh</span>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td style="font-weight: 700; color: var(--cross);">5</td>
+              <td class="dept-cell">Paediatrics</td>
+              <td>
+                <div class="doc-badge-list">
+                  <div class="doc-item">
+                    <strong>Dr. Abhijit Konwar</strong>
+                    <span class="doc-degree-pill">DCH</span>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td style="font-weight: 700; color: var(--cross);">6</td>
+              <td class="dept-cell">Radiology</td>
+              <td>
+                <div class="doc-badge-list">
+                  <div class="doc-item">
+                    <strong>Dr. Ajit Baruah</strong>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td style="font-weight: 700; color: var(--cross);">7</td>
+              <td class="dept-cell">Pathology</td>
+              <td>
+                <div class="doc-badge-list">
+                  <div class="doc-item">
+                    <strong>Dr. Dipak Das</strong>
+                  </div>
+                  <div class="doc-item">
+                    <strong>Dr. Siddhartha Deuri</strong>
+                  </div>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="section__inner footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="nav__brand">
+          <svg class="nav__cross" viewBox="0 0 100 100" aria-hidden="true">
+            <rect x="42" y="18" width="16" height="64" fill="currentColor" />
+            <rect x="18" y="42" width="64" height="16" fill="currentColor" />
+          </svg>
+          <span class="nav__brand-text">HGM<em>Nursing Home</em></span>
+        </a>
+        <p>Multi-specialty care, all under one roof.</p>
+      </div>
+
+      <div class="footer__links">
+        <h4>Explore</h4>
+        <a href="index.html#about">About</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="specialists.html">Specialist</a>
+        <a href="index.html#visit">Visit</a>
+      </div>
+
+      <div class="footer__contact">
+        <h4>Contact</h4>
+        <a href="tel:+919435515702">+91 94355 15702</a>
+        <a href="mailto:hgm.nh.golaghat@gmail.com" style="word-break: break-all;">hgm.nh.golaghat@gmail.com</a>
+        <span>Golaghat, AS, India, 785621</span>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span id="year"></span> HGM Nursing Home. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp & Back to top -->
+  <a href="https://wa.me/919435515702" class="fab" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path fill="currentColor"
+        d="M16 3C9 3 3 8.6 3 15.5c0 3 1.1 5.7 3 7.8L4.6 29l6-1.8c1.6.8 3.4 1.3 5.4 1.3 7 0 13-5.6 13-12.5S23 3 16 3z" />
+    </svg>
+  </a>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 4l-8 8h5v8h6v-8h5z" fill="currentColor" />
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+  <script src="specialists.js"></script>
+</body>
+
+</html>

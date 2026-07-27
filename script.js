@@ -56,7 +56,7 @@ window.addEventListener('scroll', updateToTop, { passive: true });
 toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
 // ============ Appointment form -> WhatsApp ============
-const WHATSAPP_NUMBER = '919876543210'; // TODO: replace with HGM's real WhatsApp business number
+const WHATSAPP_NUMBER = '919435515702';
 
 const form = document.getElementById('appt-form');
 const successPanel = document.getElementById('appt-success');
