@@ -331,8 +331,8 @@
       let floatIndex = (-this.currentAngle / angleStep) % count;
       if (floatIndex < 0) floatIndex += count;
 
-      const isMobile = window.innerWidth < 768;
-      const spacing = this.isMini ? (isMobile ? 220 : 340) : (isMobile ? 280 : 440);
+      const isMobile = window.innerWidth <= 768;
+      const spacing = this.isMini ? (isMobile ? 290 : 340) : (isMobile ? 330 : 440);
 
       this.cards.forEach((cardObj, i) => {
         // Offset from current front card index (-count/2 to +count/2)
@@ -438,11 +438,15 @@
     start() {
       const loop = () => {
         if (!this.isDragging) {
+          const isMobile = window.innerWidth <= 768;
+          const speed = isMobile ? this.autoRotateSpeed * 2.5 : this.autoRotateSpeed;
+          const lerpFactor = isMobile ? 0.14 : 0.08;
+
           // Lerp angle towards target or auto-rotate
           if (Math.abs(this.targetAngle - this.currentAngle) > 0.05) {
-            this.currentAngle += (this.targetAngle - this.currentAngle) * 0.08;
+            this.currentAngle += (this.targetAngle - this.currentAngle) * lerpFactor;
           } else if (this.isPlaying && !this.isHovered) {
-            this.currentAngle -= this.autoRotateSpeed;
+            this.currentAngle -= speed;
             this.targetAngle = this.currentAngle;
           }
           this.updatePositions();
@@ -612,8 +616,8 @@
 
     if (masterStage && masterRing && masterItems.length > 0) {
       // Adjust radius based on screen width
-      const isMobile = window.innerWidth < 768;
-      const radius = isMobile ? 340 : 750;
+      const isMobile = window.innerWidth <= 768;
+      const radius = isMobile ? 380 : 750;
 
       masterCarousel = new Orbit3DCarousel({
         stage: masterStage,
@@ -711,8 +715,8 @@
         setTimeout(() => {
           const stage = document.getElementById(`sec-stage-${secIdx}`);
           const ring = document.getElementById(`sec-ring-${secIdx}`);
-          const isMobile = window.innerWidth < 768;
-          const radius = isMobile ? 220 : 440;
+          const isMobile = window.innerWidth <= 768;
+          const radius = isMobile ? 270 : 440;
 
           if (stage && ring && secItems.length > 0) {
             const secCarousel = new Orbit3DCarousel({

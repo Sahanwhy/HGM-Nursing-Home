@@ -735,38 +735,75 @@
 
 /* Media Queries */
 @media (max-width: 768px) {
+  /* Master 3D Circular Showcase - Larger cards & stage for mobile */
   .carousel-3d-stage {
-    height: 420px;
+    height: 500px;
+    margin: 0.5rem auto 1.5rem;
   }
   .carousel-3d-ring {
-    width: 250px;
-    height: 320px;
-    margin-left: -125px;
-    margin-top: -160px;
+    width: 310px;
+    height: 390px;
+    margin-left: -155px;
+    margin-top: -195px;
   }
   .card-3d {
-    width: 250px;
-    height: 320px;
+    width: 310px;
+    height: 390px;
+    border-radius: 20px;
   }
   .card-3d__title {
-    font-size: 1rem;
+    font-size: 1.15rem;
+  }
+  .card-3d__info {
+    padding: 0.9rem 1.2rem;
   }
 
+  /* Section 3D Circular Slideshow - Larger cards & stage for mobile */
   .sec-3d-stage {
-    height: 320px;
+    height: 420px;
   }
   .sec-3d-ring {
-    width: 210px;
-    height: 270px;
-    margin-left: -105px;
-    margin-top: -135px;
+    width: 280px;
+    height: 350px;
+    margin-left: -140px;
+    margin-top: -175px;
   }
   .sec-card-3d {
-    width: 210px;
-    height: 270px;
+    width: 280px;
+    height: 350px;
+    border-radius: 18px;
   }
 
   .dept-info__title {
     font-size: 1.8rem;
   }
 }
+
+@media (max-width: 400px) {
+  .carousel-3d-stage {
+    height: 450px;
+  }
+  .carousel-3d-ring,
+  .card-3d {
+    width: 275px;
+    height: 350px;
+  }
+  .carousel-3d-ring {
+    margin-left: -137.5px;
+    margin-top: -175px;
+  }
+
+  .sec-3d-stage {
+    height: 380px;
+  }
+  .sec-3d-ring,
+  .sec-card-3d {
+    width: 245px;
+    height: 310px;
+  }
+  .sec-3d-ring {
+    margin-left: -122.5px;
+    margin-top: -155px;
+  }
+}
+
