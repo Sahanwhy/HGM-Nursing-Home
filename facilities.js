@@ -332,7 +332,8 @@
       if (floatIndex < 0) floatIndex += count;
 
       const isMobile = window.innerWidth <= 768;
-      const spacing = this.isMini ? (isMobile ? 290 : 340) : (isMobile ? 330 : 440);
+      const spacing = this.isMini ? (isMobile ? 180 : 340) : (isMobile ? 220 : 440);
+      const maxVisibleOffset = isMobile ? 1.5 : 2.6;
 
       this.cards.forEach((cardObj, i) => {
         // Offset from current front card index (-count/2 to +count/2)
@@ -341,14 +342,16 @@
 
         const absOffset = Math.abs(offset);
 
-        // Hide cards that are far back in the 3D orbit ring to prevent clutter
-        if (absOffset > 2.6) {
+        // Hide cards that are far back in the 3D orbit ring to prevent overflow and clutter
+        if (absOffset > maxVisibleOffset) {
           cardObj.element.style.opacity = '0';
           cardObj.element.style.visibility = 'hidden';
+          cardObj.element.style.display = 'none';
           cardObj.element.classList.remove('is-active');
           return;
         }
 
+        cardObj.element.style.display = 'block';
         const sign = offset < 0 ? -1 : (offset > 0 ? 1 : 0);
         const normOffset = Math.min(absOffset, 2.5);
 
